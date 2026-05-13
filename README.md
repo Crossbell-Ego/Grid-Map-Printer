@@ -78,5 +78,5 @@ resolution = 4000 / 80  # 根據實際地圖修改
 
 ## 📁 檔案說明
 -   `draw_map.py`: 編輯器主程式。
--   `map01_edited.pgm`: 預設讀取的原始地圖檔。
+-   `map01.pgm`: 預設讀取的原始地圖檔。
 -   `map_YYYYMMDD_HHMMSS.pgm`: 編輯後的產出檔案。
