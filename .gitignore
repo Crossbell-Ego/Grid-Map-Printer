@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+# 忽略除了原始地圖以外的所有 pgm
+*.pgm
+!map01.pgm
+
+# Logs
+*.log
